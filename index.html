@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Efecto Esmeralda | Video, Web y Catalogos</title>
+    <meta
+      name="description"
+      content="Landing profesional inspirada en Efecto Bermu con identidad turquesa y esmeralda, secciones editables y portafolio de catalogos."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="inicio">
+      <nav class="nav">
+        <a class="brand" href="#inicio" aria-label="Inicio">
+          <span class="brand-mark">E</span>
+          <span>Efecto Esmeralda</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#servicios">Servicios</a>
+          <a href="#web">Web</a>
+          <a href="#catalogos">Catalogos</a>
+          <a href="#precios">Precios</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">Editor de video · Diseno web · Catalogos digitales</p>
+          <h1>Donde cada segundo cuenta y cada pagina convierte.</h1>
+          <p class="hero-text">
+            Convierte tus ideas en videos, webs y catalogos que captan atencion,
+            explican tu valor y ayudan a vender con una presencia digital clara.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contacto">Solicitar proyecto</a>
+            <a class="button ghost" href="#catalogos">Ver catalogos</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Resumen visual">
+          <div class="phone-frame">
+            <div class="video-card">
+              <span>00:03</span>
+              <strong>Hook visual</strong>
+              <p>Subtitulos, cortes, zooms y ritmo para retener.</p>
+            </div>
+            <div class="reel-bars">
+              <i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+          <div class="metric-card">
+            <strong>+200</strong>
+            <span>proyectos entregados</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Especialidades">
+        <div>
+          <span>TikTok & Reels</span>
+          <span>Subtitulos Animados</span>
+          <span>YouTube Shorts</span>
+          <span>Landing Pages</span>
+          <span>Catalogos Digitales</span>
+          <span>Tiendas Online</span>
+        </div>
+      </section>
+
+      <section class="section about">
+        <div>
+          <p class="eyebrow">Sobre el servicio</p>
+          <h2>Contenido corto, webs rapidas y catalogos listos para vender.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            Una presencia digital fuerte no depende de tener mil piezas sueltas:
+            depende de que cada video, pagina y catalogo lleve al cliente al
+            siguiente paso sin friccion.
+          </p>
+          <ul class="check-list">
+            <li>Edicion orientada a retencion y claridad.</li>
+            <li>Paginas modulares para crecer por secciones.</li>
+            <li>Catalogos visuales para productos, servicios o casos de exito.</li>
+            <li>Botones directos a WhatsApp, email e Instagram.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section stats">
+        <article>
+          <strong>3x</strong>
+          <span>Mayor retencion con edicion dinamica</span>
+        </article>
+        <article>
+          <strong>80%</strong>
+          <span>Menos tiempo perdido en tareas tecnicas</span>
+        </article>
+        <article>
+          <strong>100%</strong>
+          <span>Listo para publicar y compartir</span>
+        </article>
+      </section>
+
+      <section class="section" id="servicios">
+        <div class="section-heading">
+          <p class="eyebrow">Lo que hago</p>
+          <h2>Todo lo necesario para dominar tu presencia digital.</h2>
+        </div>
+        <div class="grid cards" id="services-grid"></div>
+      </section>
+
+      <section class="section web-band" id="web">
+        <div class="section-heading">
+          <p class="eyebrow">Diseno web</p>
+          <h2>Tu negocio merece estar en internet con una pagina que puedas ampliar.</h2>
+        </div>
+        <div class="web-layout">
+          <div class="web-copy">
+            <p>
+              Esta version incluye una estructura preparada para agregar nuevas
+              paginas internas, secciones de servicio, portafolios de catalogo y
+              bloques personalizados segun crezca el proyecto.
+            </p>
+            <a class="button primary" href="pages.html">Ver paginas disponibles</a>
+          </div>
+          <div class="feature-list" id="web-features"></div>
+        </div>
+      </section>
+
+      <section class="section" id="catalogos">
+        <div class="section-heading">
+          <p class="eyebrow">Portafolio de catalogos</p>
+          <h2>Ejemplos editables para mostrar productos, servicios o trabajos.</h2>
+        </div>
+        <div class="catalog-toolbar">
+          <button class="filter active" type="button" data-filter="todos">Todos</button>
+          <button class="filter" type="button" data-filter="video">Video</button>
+          <button class="filter" type="button" data-filter="web">Web</button>
+          <button class="filter" type="button" data-filter="catalogo">Catalogo</button>
+        </div>
+        <div class="grid catalog-grid" id="catalog-grid"></div>
+      </section>
+
+      <section class="section process">
+        <div class="section-heading">
+          <p class="eyebrow">Como trabajo</p>
+          <h2>De tu idea al resultado final en pasos simples.</h2>
+        </div>
+        <div class="timeline" id="process-list"></div>
+      </section>
+
+      <section class="section" id="precios">
+        <div class="section-heading">
+          <p class="eyebrow">Tarifas</p>
+          <h2>Planes claros para empezar y crecer.</h2>
+        </div>
+        <div class="grid pricing" id="pricing-grid"></div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="section-heading">
+          <p class="eyebrow">Testimonios</p>
+          <h2>Clientes que ya tienen contenido y presencia digital funcionando.</h2>
+        </div>
+        <div class="grid cards" id="testimonials-grid"></div>
+      </section>
+
+      <section class="section faq">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2>Preguntas frecuentes.</h2>
+        </div>
+        <div id="faq-list"></div>
+      </section>
+
+      <section class="section contact" id="contacto">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2>Listo para que tus videos, paginas y catalogos trabajen por ti?</h2>
+          <p>
+            Cuentame tu proyecto y te preparo una propuesta directa, visual y
+            lista para publicar.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="https://wa.me/34000000000">Escribir por WhatsApp</a>
+          <a class="button ghost" href="mailto:hola@efectoesmeralda.com">Enviar email</a>
+          <a class="button ghost" href="https://instagram.com/">Ver Instagram</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <strong>Cada segundo cuenta. Cada pagina tambien.</strong>
+      <span>© 2026 Efecto Esmeralda. Todos los derechos reservados.</span>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

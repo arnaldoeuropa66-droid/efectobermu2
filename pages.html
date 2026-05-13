@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paginas y Secciones | Efecto Esmeralda</title>
+    <meta
+      name="description"
+      content="Base para ampliar la web con paginas internas, secciones y catalogos."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">E</span>
+          <span>Efecto Esmeralda</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="index.html#servicios">Servicios</a>
+          <a href="index.html#catalogos">Catalogos</a>
+          <a href="index.html#precios">Precios</a>
+          <a href="index.html#contacto">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="pages-main">
+      <section class="section page-hero">
+        <p class="eyebrow">Arquitectura ampliable</p>
+        <h1>Paginas, secciones y catalogos listos para crecer.</h1>
+        <p class="hero-text">
+          Usa esta vista como indice de nuevas paginas. Para agregar otra, crea
+          un archivo HTML nuevo o suma un elemento en la lista pages dentro de data.js.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="page-grid" id="pages-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <strong>Base preparada para ampliar.</strong>
+      <span>Vuelve a la pagina principal cuando quieras.</span>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
